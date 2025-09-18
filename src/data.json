@@ -1,0 +1,67 @@
+{
+  "things": [
+    {
+      "id": "0",
+      "name": "Produkt0",
+      "kategorie": "Kategorie1",
+      "anzahl": 1,
+      "lagerort": "Produktion1"
+    },
+    {
+      "id": "1",
+      "name": "Produkt2",
+      "kategorie": "Kategorie3",
+      "lagerort": "Raum1",
+      "anzahl": 5
+    },
+    {
+      "id": "3",
+      "name": "Produkt4",
+      "kategorie": "Kategorie3",
+      "anzahl": 10,
+      "lagerort": "Raum1"
+    },
+    {
+      "id": "4",
+      "name": "Produkt5",
+      "kategorie": "Kategorie2",
+      "anzahl": 3,
+      "lagerort": "Produktion1"
+    },
+    {
+      "id": "5",
+      "name": "Produkt6",
+      "kategorie": "Kategorie3",
+      "anzahl": 1,
+      "lagerort": "Raum1"
+    },
+    {
+      "id": "6",
+      "name": "Produkt7",
+      "kategorie": "Kategorie1",
+      "anzahl": 7,
+      "lagerort": "Halle1"
+    },
+    {
+      "id": "7",
+      "name": "Produkt8",
+      "kategorie": "Kategorie2",
+      "anzahl": 6,
+      "lagerort": "Halle2"
+    },
+    {
+      "id": "8",
+      "name": "Produkt9",
+      "kategorie": "Kategorie3",
+      "anzahl": 5,
+      "lagerort": "Halle2"
+    },
+    {
+      "id": "9",
+      "name": "Produkt11",
+      "kategorie": "Kategorie2",
+      "anzahl": 1,
+      "lagerort": "Halle1"
+    }
+  ]
+}
